@@ -1,0 +1,102 @@
+# Publications and working papers shown on the Research page.
+# To show an "Abstract" toggle for a paper, add an `abstract:` field.
+# The BibTeX entry is generated from the fields below (volume/number/pages are optional).
+
+published:
+  - key: ballinari2026improving
+    title: "Improving the Finite Sample Performance of Double/Debiased Machine Learning with Propensity Score Calibration"
+    authors: "Ballinari, Daniele and Bearth, Nora"
+    coauthors: "Nora Bearth"
+    journal: "Journal of Applied Econometrics"
+    year: 2026
+    doi: "10.1002/jae.70057"
+    paper: "https://onlinelibrary.wiley.com/doi/full/10.1002/jae.70057"
+    code: "https://github.com/dballinari/Improving-the-Finite-Sample-Performance-of-DML-with-Propensity-Score-Calibration"
+
+  - key: ballinari2024calibrating
+    title: "Calibrating doubly-robust estimators with unbalanced treatment assignment"
+    authors: "Ballinari, Daniele"
+    journal: "Economics Letters"
+    year: 2024
+    doi: "10.1016/j.econlet.2024.111838"
+    paper: "https://doi.org/10.1016/j.econlet.2024.111838"
+    code: "https://github.com/dballinari/Simulation-CU-DML"
+
+  - key: audrino2022attention
+    title: "When Does Attention Matter? The Effect of Investor Attention on Stock Market Volatility Around News Releases"
+    authors: "Audrino, Francesco and Ballinari, Daniele and Sigrist, Fabio"
+    coauthors: "Francesco Audrino and Fabio Sigrist"
+    journal: "International Review of Financial Analysis"
+    year: 2022
+    doi: "10.1016/j.irfa.2022.102185"
+    paper: "https://doi.org/10.1016/j.irfa.2022.102185"
+
+  - key: ballinari2021gauge
+    title: "How to Gauge Investor Behavior? A Comparison of Online Investor Sentiment Measures"
+    authors: "Ballinari, Daniele and Behrendt, Simon"
+    coauthors: "Simon Behrendt"
+    journal: "Digital Finance"
+    year: 2021
+    volume: 3
+    number: 2
+    pages: "169--204"
+    doi: "10.1007/s42521-021-00038-2"
+    paper: "https://link.springer.com/article/10.1007/s42521-021-00038-2"
+
+  - key: ballinari2020structural
+    title: "Structural breaks in online investor sentiment: A note on the nonstationarity of financial chatter"
+    authors: "Ballinari, Daniele and Behrendt, Simon"
+    coauthors: "Simon Behrendt"
+    journal: "Finance Research Letters"
+    year: 2020
+    doi: "10.1016/j.frl.2020.101479"
+    paper: "https://doi.org/10.1016/j.frl.2020.101479"
+
+  - key: audrino2020impact
+    title: "The impact of sentiment and attention measures on stock market volatility"
+    authors: "Audrino, Francesco and Ballinari, Daniele and Sigrist, Fabio"
+    coauthors: "Francesco Audrino and Fabio Sigrist"
+    journal: "International Journal of Forecasting"
+    year: 2020
+    doi: "10.1016/j.ijforecast.2019.05.010"
+    paper: "https://doi.org/10.1016/j.ijforecast.2019.05.010"
+
+working:
+  - key: ballinari2025fx
+    title: "FX Sentiment Analysis with Large Language Models"
+    authors: "Ballinari, Daniele and Gentner-Maly, Jessica"
+    coauthors: "Jessica Gentner-Maly"
+    year: 2025
+    note: "SSRN Working Paper"
+    paper: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5406332"
+
+  - key: ballinari2024semiparametric
+    title: "Semiparametric inference for impulse response functions using double/debiased machine learning"
+    authors: "Ballinari, Daniele and Wehrli, Alexander"
+    coauthors: "Alexander Wehrli"
+    year: 2024
+    note: "arXiv:2411.10009"
+    paper: "https://arxiv.org/abs/2411.10009"
+
+  - key: ballinari2021chatter
+    title: "From Chatter to Action: An Index of Sustainability Sentiment"
+    authors: "Ballinari, Daniele and Mahmoud, Ola"
+    coauthors: "Ola Mahmoud"
+    year: 2021
+    note: "SSRN Working Paper"
+    paper: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3964819"
+
+  - key: ballinari2021regret
+    title: "Je ne regrette rien? An Empirical Test of Regret Theory and Stock Returns"
+    authors: "Ballinari, Daniele and M{\\\"u}ller, C{\\'e}dric"
+    coauthors: "Cédric Müller"
+    year: 2021
+    note: "SSRN Working Paper"
+    paper: "https://ssrn.com/abstract=3786835"
+
+  - key: ballinari2021retail
+    title: "Retail investors’ trading activity and the predictability of stock return correlations"
+    authors: "Ballinari, Daniele"
+    year: 2021
+    note: "SSRN Working Paper"
+    paper: "https://ssrn.com/abstract=3709775"

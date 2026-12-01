@@ -1,0 +1,22 @@
+{% assign p = include.p %}
+<li>
+	<span class="entry-title">{{ p.title }}</span>
+	<span class="entry-meta">{% if p.journal %}<i>{{ p.journal }}</i>, {% endif %}{{ p.year }}{% if p.coauthors %}, with {{ p.coauthors }}{% endif %}</span>
+	<span class="entry-links">
+		{% if p.paper %}<a href="{{ p.paper }}">Paper</a>{% endif %}
+		{% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
+		{% if p.abstract %}<details><summary>Abstract</summary><div class="abstract">{{ p.abstract }}</div></details>{% endif %}
+		<details><summary>BibTeX</summary><pre>{% if p.journal %}@article{% else %}@unpublished{% endif %}{ {{- p.key }},
+  title   = { {{- p.title | replace: "’", "'" }}},
+  author  = { {{- p.authors }}},{% if p.journal %}
+  journal = { {{- p.journal }}},{% endif %}
+  year    = { {{- p.year }}},{% if p.volume %}
+  volume  = { {{- p.volume }}},{% endif %}{% if p.number %}
+  number  = { {{- p.number }}},{% endif %}{% if p.pages %}
+  pages   = { {{- p.pages }}},{% endif %}{% if p.doi %}
+  doi     = { {{- p.doi }}},{% endif %}{% if p.note %}
+  note    = { {{- p.note }}},
+  url     = { {{- p.paper }}},{% endif %}
+}</pre></details>
+	</span>
+</li>
