@@ -96,6 +96,10 @@ animation: false
 # add default values to specific pages or layouts
 defaults:
   - scope:
+      path: "" # all pages: image shown when a link is shared (1200x630)
+    values:
+      image: /assets/images/share-card.png
+  - scope:
       path: "" # an empty string here means all files in the project
       layout: "post"
     values:
