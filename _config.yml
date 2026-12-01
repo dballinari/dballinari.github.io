@@ -22,7 +22,7 @@ url: https://dballinari.github.io
 permalink: /:title/
 
 # To enable Google Analytics 4, supply your measurement ID (G-XXXXXXXXXX) below
-# analytics-google: 'G-XXXXXXXXXX'
+analytics-google: 'G-1GW5RCX32E'
 
 # To enable piwik tracking, supply your url & site ID below
 # analytics-piwik-url: 'piwik.my-host.com'
