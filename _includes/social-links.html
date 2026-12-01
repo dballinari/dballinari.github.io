@@ -59,6 +59,12 @@
         </a>
     {% endif %}
 
+    {% if site.google-scholar %}
+        <a class="link" data-title="Google Scholar" href="https://scholar.google.com/citations?user={{ site.google-scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar">
+            <svg class="icon icon-google-scholar"><use xlink:href="#icon-google-scholar"></use></svg>
+        </a>
+    {% endif %}
+
     {% if site.gitlab %}
         <a class="link" data-title="gitlab.com/{{ site.gitlab }}" href="https://gitlab.com/{{ site.gitlab }}" target="_blank">
             <svg class="icon icon-gitlab"><use xlink:href="#icon-gitlab"></use></svg>

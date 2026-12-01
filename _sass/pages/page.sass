@@ -10,3 +10,47 @@
         width: 50%
         margin: 0 auto
         display: block
+
+.page
+    h2
+        margin-top: 4rem
+        margin-bottom: 1.5rem
+        padding-bottom: .6rem
+        border-bottom: 1px solid $epsilon
+
+    p
+        line-height: 1.8
+
+ul.entries
+    list-style: none
+    padding: 0
+    margin: 0 0 2rem
+
+    > li
+        margin-bottom: 2rem
+        line-height: 1.5
+
+    .entry-title
+        display: block
+        color: $beta
+        font-weight: 400
+
+    .entry-meta
+        display: block
+        font-size: 1.4rem
+        color: $alpha
+
+    .entry-links
+        display: block
+        margin-top: .3rem
+        font-size: 1.3rem
+
+        > a
+            text-decoration: none
+            margin-right: 1.2rem
+
+            &:before
+                content: "\2192\00a0"
+
+            &:hover
+                text-decoration: underline

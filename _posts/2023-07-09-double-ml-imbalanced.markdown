@@ -22,14 +22,14 @@ I'll start with a concise review of the double-debiased estimator, highlighting 
 
 To illustrate the impact of unbalanced treatment assignment, I'll present the findings of a small simulation study. This study will underscore the sensitivity of the double-debiased estimator and showcase how the proposed adjustment can mitigate bias effectively.
 
-Furthermore, I'll extend the simulation to evaluate the performance of these adjustment in a decision-making scenarios where we try to find an optimal policy to assign treatments.
+Furthermore, I'll extend the simulation to evaluate the performance of these adjustments in decision-making scenarios where we try to find an optimal policy to assign treatments.
 
 The code for this blog post is available on [GitHub](https://github.com/dballinari/simulation-unbalanced-treatment).
 
 ## Double-debiased ML
 In many fields we are interested in measuring the expected effect that a specific policy $D$ has on an outcome variable $Y$. This quantity is called the average treatment effect (ATE) and defined as $E[Y(1)-Y(0)]$, where $Y(1)$ is the potential outcome if we would be subject to the policy (treated), and $Y(0)$ if we would not be (non-treated). For example, we might be interested to know the effect that a specific drug has on the recovery of a patient. In this case, the drug is the policy and the recovery is the outcome.
 
-The estimation of this quantity is not trivial. In fact, we generally do not observe both potential outcomes for the same subject. Moreover, in many situations we do not have data from a controlled experiment. In order to estimate the ATE, we need to make four assumptions. The first one is the stable unit treatment value assumption (SUTVA). It states that the potential outcome of a subject does not depend on the treatment assignment of other subjects and that definition of "treatment" is consistent across subjects. The second assumption that we need to make is the unconfoundedness assumption. Under this assumption, the treatment assignment is as good as random, conditional on the covariates (i.e. a set of observable characteristics). Third, we need to assume that the treatment assignment is not deterministic. And finally, we assume that the treatment assignment does not affect the covariates (exogenity assumption).
+The estimation of this quantity is not trivial. In fact, we generally do not observe both potential outcomes for the same subject. Moreover, in many situations we do not have data from a controlled experiment. In order to estimate the ATE, we need to make four assumptions. The first one is the stable unit treatment value assumption (SUTVA). It states that the potential outcome of a subject does not depend on the treatment assignment of other subjects and that definition of "treatment" is consistent across subjects. The second assumption that we need to make is the unconfoundedness assumption. Under this assumption, the treatment assignment is as good as random, conditional on the covariates (i.e. a set of observable characteristics). Third, we need to assume that the treatment assignment is not deterministic. And finally, we assume that the treatment assignment does not affect the covariates (exogeneity assumption).
 
 Under these assumptions, we can estimate the ATE using the following formula:
 
@@ -37,7 +37,7 @@ $$
 \theta = E[Y(1)-Y(0)] = E\left[\mu_1(X)-\mu_0(X) + \frac{D(Y-\mu_1(X))}{e(X)} - \frac{(1-D)(Y-\mu_0(X))}{1-e(X)}\right]
 $$
 
-where $e(X)$ is the probability of being treated (propensity score) and $\mu_{(d)}(X)=E[Y|X, D=d]$. The right-hand side of the equation is called the augmented inverse probability weighting (AIPW) estimator or double-robust estimator. Ideally we would like to estimate the nuisance functions $\mu_1(X)$, $\mu_0(X)$ and $e(X)$ using modern machine learning methods while still have a consistent and asymptotically normally distributed estimator. With two crucial ingredients, this is indeed possible. First, the following conditions need to be satisfied[^1]:
+where $e(X)$ is the probability of being treated (propensity score) and $\mu_{(d)}(X)=E[Y|X, D=d]$. The right-hand side of the equation is called the augmented inverse probability weighting (AIPW) estimator or double-robust estimator. Ideally we would like to estimate the nuisance functions $\mu_1(X)$, $\mu_0(X)$ and $e(X)$ using modern machine learning methods while still having a consistent and asymptotically normally distributed estimator. With two crucial ingredients, this is indeed possible. First, the following conditions need to be satisfied[^1]:
 - Overlap: $\eta < e(x) < 1-\eta$ for $\eta>0$ and for all $x \in \mathcal{X}$.
 - Consistency: the machine learning methods are sup-norm consistent
 
