@@ -3,6 +3,10 @@ layout: default
 ---
 {% include header.html %}
 
+{% unless page.url == '/' or page.layout == 'post' or page.title == 'Tags' or page.hide_title %}
+<h1 class="page-title">{{ page.title }}</h1>
+{% endunless %}
+
 {{content}}
 
 {% include footer.html %}

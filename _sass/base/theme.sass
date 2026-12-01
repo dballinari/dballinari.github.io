@@ -1,0 +1,258 @@
+// Color tokens, light and dark
+\:root
+    --bg: #ffffff
+    --bg-soft: #f6f7f9
+    --text: #4a4f57
+    --text-strong: #1c1f24
+    --text-muted: #8a9099
+    --border: #e6e8eb
+    --accent: #1f5f8b
+    --accent-soft: rgba(31, 95, 139, 0.08)
+    color-scheme: light
+
+@media (prefers-color-scheme: dark)
+    \:root
+        --bg: #15181c
+        --bg-soft: #1d2126
+        --text: #c3c8cf
+        --text-strong: #eef1f4
+        --text-muted: #868d96
+        --border: #2b3037
+        --accent: #7fb6e0
+        --accent-soft: rgba(127, 182, 224, 0.12)
+        color-scheme: dark
+
+html, body
+    background: var(--bg)
+
+body
+    color: var(--text)
+
+// serif headings
+h1, h2, h3, h4,
+.site-title,
+.hero-name
+    font-family: $fontSerif
+    letter-spacing: 0
+
+h1
+    font-weight: 600
+
+a
+    color: var(--accent)
+    text-decoration-thickness: 1px
+    text-underline-offset: 2px
+
+::selection
+    background: var(--accent-soft)
+
+// ---------- compact site header ----------
+.site-header
+    display: flex
+    align-items: center
+    justify-content: space-between
+    flex-wrap: wrap
+    gap: 1rem 2rem
+    padding: 2.4rem 0
+    border-bottom: 1px solid var(--border)
+    margin-bottom: 5rem
+
+    > .brand
+        display: flex
+        align-items: center
+        gap: 1.2rem
+        text-decoration: none
+        color: var(--text-strong)
+
+        > .selfie
+            width: 36px
+            height: 36px
+            border-radius: 50%
+            object-fit: cover
+
+        > .site-title
+            font-size: 2rem
+            font-weight: 600
+            color: var(--text-strong)
+
+    @media #{$below}
+        justify-content: center
+        margin-bottom: 3.5rem
+
+.site-nav
+    > .list
+        list-style: none
+        margin: 0
+        padding: 0
+        display: flex
+        flex-wrap: wrap
+        justify-content: center
+        gap: .4rem 2rem
+
+        > .item > .link
+            font-size: 1.5rem
+            font-weight: 400
+            color: var(--text)
+            text-decoration: none
+            padding: .4rem 0
+            border-bottom: 2px solid transparent
+            transition: color .2s, border-color .2s
+
+            &:hover
+                color: var(--accent)
+
+            &.active
+                color: var(--text-strong)
+                border-color: var(--accent)
+
+// pages no longer need room for the old absolutely positioned nav
+.page, .post, .home, .blog, .projects
+    margin-top: 0
+
+.page > h1,
+.post > .title
+    margin-top: 0
+
+.page > h1
+    margin-bottom: 4rem
+
+// ---------- home / about hero ----------
+.hero
+    display: flex
+    align-items: center
+    gap: 4rem
+    margin-bottom: 4rem
+
+    > .selfie
+        flex: 0 0 170px
+        width: 170px
+        height: 170px
+        border-radius: 50%
+        object-fit: cover
+
+    .hero-name
+        font-size: 4rem
+        margin: 0 0 .6rem
+        color: var(--text-strong)
+
+    .hero-role
+        font-size: 1.8rem
+        color: var(--text-muted)
+        margin: 0 0 1.4rem
+        font-weight: 400
+
+    .social-links
+        margin-top: 0
+
+        > .link
+            width: 30px
+
+    @media #{$below}
+        flex-direction: column
+        text-align: center
+        gap: 2rem
+
+        > .selfie
+            flex-basis: auto
+            width: 140px
+            height: 140px
+
+        .hero-name
+            font-size: 3.2rem
+
+.bio
+    p
+        font-size: 1.7rem
+        line-height: 1.8
+
+.interests
+    list-style: none
+    padding: 0
+    margin: 0 0 2rem
+    display: flex
+    flex-wrap: wrap
+    gap: .8rem
+
+    > li
+        font-size: 1.3rem
+        line-height: 1
+        padding: .7rem 1.2rem
+        border-radius: 999px
+        background: var(--accent-soft)
+        color: var(--accent)
+        font-weight: 400
+
+.social-links > .link > .icon
+    fill: var(--text-strong)
+
+// ---------- publications ----------
+ul.entries
+    details
+        display: inline-block
+        margin-right: 1.2rem
+        font-size: 1.3rem
+
+        &[open]
+            flex-basis: 100%
+            margin-top: .2rem
+
+        > summary
+            cursor: pointer
+            color: var(--accent)
+            list-style: none
+            display: inline
+
+            &::-webkit-details-marker
+                display: none
+
+            &:before
+                content: "\25B8\00a0"
+
+        &[open] > summary:before
+            content: "\25BE\00a0"
+
+        > .abstract
+            margin: .8rem 0 1rem
+            padding: 1.2rem 1.6rem
+            background: var(--bg-soft)
+            border-left: 3px solid var(--accent)
+            border-radius: 0 4px 4px 0
+            font-size: 1.45rem
+            line-height: 1.7
+            color: var(--text)
+
+        > pre
+            margin: .8rem 0 1rem
+            font-size: 1.2rem
+            line-height: 1.7
+            white-space: pre
+            color: var(--text-strong)
+
+    .entry-links
+        display: flex
+        flex-wrap: wrap
+        align-items: baseline
+
+        > pre, details > pre
+            overflow-x: auto
+
+// footer: no decorative dot
+.footer-main:before
+    display: none
+
+.page > .page-title
+    font-size: 3.4rem
+    text-align: left
+    margin: 0 0 3rem
+
+.page > .page-title + h2
+    margin-top: 0
+
+// blog list: remove decorative divider dot, align left
+.blog > .list
+    border-top: none
+    margin-top: 0
+    padding-top: 0
+
+    &:before
+        display: none
