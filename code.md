@@ -33,4 +33,14 @@ layout: page
 			<a href="https://github.com/dballinari/GoogleTrends-Scraper">GitHub</a>
 		</span>
 	</li>
+	<li>
+		<span class="entry-title">calibrated-dml</span>
+		<span class="entry-meta">Calibrated doubly robust (DML/AIPW) estimators of the average treatment effect when very few or very many units are treated. The propensity score model is trained on an under-sampled, balanced sample and then calibrated back to the original treatment share, which keeps the inverse probability weights stable. Works with any scikit-learn regressor and classifier.</span>
+		<span class="entry-install"><code>pip install calibrated-dml</code></span>
+		<span class="entry-links">
+			<a href="https://pypi.org/project/calibrated-dml/">PyPI</a>
+			<a href="https://github.com/dballinari/Calibrating-doubly-robust-estimators-with-unbalanced-treatment-assignment">GitHub</a>
+			<a href="https://doi.org/10.1016/j.econlet.2024.111838">Paper</a>
+		</span>
+	</li>
 </ul>
