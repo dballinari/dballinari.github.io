@@ -24,4 +24,13 @@ layout: page
 			<a href="https://github.com/dballinari/volterra-krr">GitHub</a>
 		</span>
 	</li>
+	<li>
+		<span class="entry-title">gtrends-scraper</span>
+		<span class="entry-meta">Daily Google Trends data over long time periods. Google Trends only shows daily values for a few months at a time, so the package downloads the range in short pieces, puts them on a common scale and returns one daily series as a pandas DataFrame.</span>
+		<span class="entry-install"><code>pip install gtrends-scraper</code></span>
+		<span class="entry-links">
+			<a href="https://pypi.org/project/gtrends-scraper/">PyPI</a>
+			<a href="https://github.com/dballinari/GoogleTrends-Scraper">GitHub</a>
+		</span>
+	</li>
 </ul>
