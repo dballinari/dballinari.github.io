@@ -1,5 +1,7 @@
 # Publications and working papers shown on the Research page.
 # To show an "Abstract" toggle for a paper, add an `abstract:` field.
+# Add `figure:` (path under /assets/images/research/) and optionally `figure_caption:`
+# to turn it into an "Abstract & figure" panel.
 # Set `category:` to `methods` (Econometric Methods) or `empirical` (Empirical Research).
 # The BibTeX entry is generated from the fields below (volume/number/pages are optional).
 
