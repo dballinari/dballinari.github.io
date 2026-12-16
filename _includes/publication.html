@@ -1,12 +1,12 @@
 {% assign p = include.p %}
 <li>
 	<span class="entry-title">{{ p.title }}</span>
-	<span class="entry-meta">{% if p.journal %}<i>{{ p.journal }}</i>, {% endif %}{{ p.year }}{% if p.coauthors %}, with {{ p.coauthors }}{% endif %}</span>
+	<span class="entry-meta">{% if p.journal %}<i>{{ p.journal }}</i>, {% endif %}{{ p.year }}{% if p.revised %} (revised {{ p.revised }}){% endif %}{% if p.coauthors %}, with {{ p.coauthors }}{% endif %}</span>
 	<span class="entry-links">
 		{% if p.paper %}<a href="{{ p.paper }}">Paper</a>{% endif %}
 		{% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
 		{% if p.figure %}<details class="highlight"><summary>Abstract &amp; figure</summary><div class="highlight-panel">
-			<figure><a href="{{ p.figure | relative_url }}" target="_blank" rel="noopener"><img src="{{ p.figure | relative_url }}" alt="{{ p.figure_caption | default: p.title | escape }}"></a>{% if p.figure_caption %}<figcaption>{{ p.figure_caption }}</figcaption>{% endif %}</figure>
+			<figure><a href="{{ p.figure | relative_url }}" target="_blank" rel="noopener"><img src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | default: p.title | escape }}"></a>{% if p.figure_caption %}<figcaption>{{ p.figure_caption }}</figcaption>{% endif %}</figure>
 			{% if p.abstract %}<div class="abstract">{{ p.abstract }}</div>{% endif %}
 		</div></details>{% elsif p.abstract %}<details><summary>Abstract</summary><div class="abstract">{{ p.abstract }}</div></details>{% endif %}
 		<details><summary>BibTeX</summary><pre>{% if p.journal %}@article{% else %}@unpublished{% endif %}{ {{- p.key }},

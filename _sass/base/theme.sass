@@ -261,8 +261,8 @@ ul.entries
 ul.entries details.highlight
     > .highlight-panel
         display: grid
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr)
-        gap: 2rem
+        grid-template-columns: minmax(0, 1fr)
+        gap: 1.6rem
         align-items: start
         margin: .8rem 0 1rem
         padding: 1.6rem
@@ -271,15 +271,14 @@ ul.entries details.highlight
         border-left: 3px solid var(--accent)
         border-radius: 0 6px 6px 0
 
-        @media (max-width: 700px)
-            grid-template-columns: minmax(0, 1fr)
-
         > figure
             margin: 0
 
             img
                 display: block
                 width: 100%
+                max-width: 680px
+                margin: 0 auto
                 height: auto
                 border-radius: 4px
                 background: #fff
@@ -304,3 +303,13 @@ ul.entries details.highlight
             font-size: 1.45rem
             line-height: 1.7
             color: var(--text)
+
+            p
+                margin: 0 0 1rem
+
+                &:last-child
+                    margin-bottom: 0
+
+// inline MathML in abstracts and captions
+.highlight-panel math
+    font-size: 1.1em

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -8 700 212" font-family="'STIX Two Text','Latin Modern Roman','Cambria Math','Times New Roman',serif" font-size="22" fill="#1d2330">
+  <title>Blocked cross-fitting with buffer observations (K = 4)</title>
+  <defs>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#ffffff"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#5b6472" stroke-width="2"/>
+    </pattern>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1d2330"/>
+    </marker>
+  </defs>
+
+  <!-- time axis -->
+  <line x1="0" y1="46" x2="608" y2="46" stroke="#1d2330" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="0" y1="40" x2="0" y2="52" stroke="#1d2330" stroke-width="2"/>
+  <line x1="600" y1="40" x2="600" y2="52" stroke="#1d2330" stroke-width="2"/>
+  <text x="0" y="30" text-anchor="middle" font-style="italic">Z<tspan font-size="15" dy="-9" font-style="normal">(<tspan font-style="italic">h</tspan>)</tspan><tspan font-size="15" dx="-21" dy="16" font-style="normal">1</tspan></text>
+  <text x="300" y="30" text-anchor="middle">…</text>
+  <text x="600" y="30" text-anchor="middle" font-style="italic">Z<tspan font-size="15" dy="-9" font-style="normal">(<tspan font-style="italic">h</tspan>)</tspan><tspan font-size="15" dx="-21" dy="16">T</tspan></text>
+
+  <!-- blocks: training (grey), evaluation (blue), buffers (hatched) -->
+  <g stroke="#1d2330" stroke-width="1.5">
+    <rect x="0" y="66" width="150" height="100" fill="#dfe3e8"/>
+    <rect x="150" y="66" width="150" height="100" fill="#dfe3e8"/>
+    <rect x="300" y="66" width="150" height="100" fill="#a9cbe8"/>
+    <rect x="450" y="66" width="150" height="100" fill="#dfe3e8"/>
+    <rect x="250" y="66" width="50" height="100" fill="url(#hatch)"/>
+    <rect x="450" y="66" width="50" height="100" fill="url(#hatch)"/>
+  </g>
+
+  <!-- block labels -->
+  <g font-style="italic" text-anchor="middle">
+    <text x="75" y="124">S<tspan font-size="15" dy="-10" font-style="normal">(<tspan font-style="italic">h</tspan>)</tspan><tspan font-size="15" dx="-21" dy="17" font-style="normal">1</tspan></text>
+    <text x="200" y="124">S<tspan font-size="15" dy="-10" font-style="normal">(<tspan font-style="italic">h</tspan>)</tspan><tspan font-size="15" dx="-21" dy="17" font-style="normal">2</tspan></text>
+    <text x="375" y="124">S<tspan font-size="15" dy="-10" font-style="normal">(<tspan font-style="italic">h</tspan>)</tspan><tspan font-size="15" dx="-21" dy="17" font-style="normal">3</tspan></text>
+    <text x="550" y="124">S<tspan font-size="15" dy="-10" font-style="normal">(<tspan font-style="italic">h</tspan>)</tspan><tspan font-size="15" dx="-21" dy="17" font-style="normal">4</tspan></text>
+  </g>
+
+  <!-- buffer widths -->
+  <line x1="252" y1="178" x2="298" y2="178" stroke="#1d2330" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <line x1="452" y1="178" x2="498" y2="178" stroke="#1d2330" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text x="275" y="202" text-anchor="middle" font-style="italic">k<tspan font-size="15" dy="5">T</tspan></text>
+  <text x="475" y="202" text-anchor="middle" font-style="italic">k<tspan font-size="15" dy="5">T</tspan></text>
+</svg>
