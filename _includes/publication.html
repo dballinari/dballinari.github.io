@@ -5,7 +5,7 @@
 	<span class="entry-links">
 		{% if p.paper %}<a href="{{ p.paper }}">Paper</a>{% endif %}
 		{% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
-		{% if p.figure %}<details class="highlight"><summary>Abstract &amp; figure</summary><div class="highlight-panel">
+		{% if p.figure %}<details class="highlight"><summary>Abstract</summary><div class="highlight-panel">
 			<figure><a href="{{ p.figure | relative_url }}" target="_blank" rel="noopener"><img src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | default: p.title | escape }}"></a>{% if p.figure_caption %}<figcaption>{{ p.figure_caption }}</figcaption>{% endif %}</figure>
 			{% if p.abstract %}<div class="abstract">{{ p.abstract }}</div>{% endif %}
 		</div></details>{% elsif p.abstract %}<details><summary>Abstract</summary><div class="abstract">{{ p.abstract }}</div></details>{% endif %}
