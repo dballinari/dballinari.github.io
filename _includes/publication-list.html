@@ -1,0 +1,9 @@
+{% comment %}Renders one research area within a publication list. Params: list, category, label.{% endcomment %}
+{% assign items = include.list | where: "category", include.category %}
+{% if items.size > 0 %}
+<h3 class="research-area">{{ include.label }}</h3>
+
+<ul class="entries">
+{% for p in items %}{% include publication.html p=p %}{% endfor %}
+</ul>
+{% endif %}

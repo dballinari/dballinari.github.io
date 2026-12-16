@@ -5,15 +5,13 @@ layout: page
 
 <h2>Publications</h2>
 
-<ul class="entries">
-{% for p in site.data.publications.published %}{% include publication.html p=p %}{% endfor %}
-</ul>
+{% include publication-list.html list=site.data.publications.published category="methods" label="Econometric Methods" %}
+{% include publication-list.html list=site.data.publications.published category="empirical" label="Empirical Research" %}
 
 <h2>Working papers</h2>
 
-<ul class="entries">
-{% for p in site.data.publications.working %}{% include publication.html p=p %}{% endfor %}
-</ul>
+{% include publication-list.html list=site.data.publications.working category="methods" label="Econometric Methods" %}
+{% include publication-list.html list=site.data.publications.working category="empirical" label="Empirical Research" %}
 
 <h2>Projects &amp; Funding</h2>
 
