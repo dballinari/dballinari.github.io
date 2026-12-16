@@ -1,5 +1,7 @@
 # Publications and working papers shown on the Research page.
 # To show an "Abstract" toggle for a paper, add an `abstract:` field.
+# Add `figure:` (path under /assets/images/research/) and optionally `figure_caption:`
+# to show the figure inside the Abstract panel.
 # Set `category:` to `methods` (Econometric Methods) or `empirical` (Empirical Research).
 # The BibTeX entry is generated from the fields below (volume/number/pages are optional).
 
@@ -84,7 +86,12 @@ working:
     authors: "Ballinari, Daniele and Wehrli, Alexander"
     coauthors: "Alexander Wehrli"
     year: 2024
-    note: "arXiv:2411.10009"
+    revised: 2026
+    note: "arXiv:2411.10009, revised 2026"
+    figure: "/assets/images/research/irf-dml-cross-fitting.png"
+    figure_alt: "Time axis split into four blocks S1 to S4; S3 is the evaluation block, with k_T buffer observations removed on each side."
+    figure_caption: "<strong>Illustration of the cross-fitting procedure.</strong> To account for serial dependence, we propose a blocked cross-fitting procedure: the time series is split into contiguous blocks, and the machine learners are trained on the remaining blocks after removing a buffer of observations around the block used for estimation. As the buffer grows with the sample size, the training and estimation samples become asymptotically independent, which we formalize through a coupling argument for absolutely regular processes."
+    abstract: "<p>We introduce a double/debiased machine learning estimator for the impulse response function in settings where a time series of interest is subjected to multiple discrete treatments, assigned over time, which can have a causal effect on future outcomes. The proposed estimator can rely on fully nonparametric relations between treatment and outcome variables, opening up the possibility to use flexible machine learning approaches to estimate impulse response functions. To this end, we extend the theory of double machine learning from an <em>i.i.d.</em> to a time series setting and show that the proposed estimator is consistent and asymptotically normally distributed at the parametric rate, allowing for semiparametric inference for dynamic effects in a time series setting. The properties of the estimator are validated numerically in finite samples by applying it to learn the impulse response function in the presence of serial dependence in both the confounder and observation innovation processes. We also illustrate the methodology empirically by applying it to the estimation of the effects of macroeconomic shocks.</p>"
     paper: "https://arxiv.org/abs/2411.10009"
 
   - key: ballinari2021chatter

@@ -256,3 +256,60 @@ ul.entries
 
     &:before
         display: none
+
+// abstract + figure panel (methods papers)
+ul.entries details.highlight
+    > .highlight-panel
+        display: grid
+        grid-template-columns: minmax(0, 1fr)
+        gap: 1.6rem
+        align-items: start
+        margin: .8rem 0 1rem
+        padding: 1.6rem
+        background: var(--bg-soft)
+        border: 1px solid var(--border)
+        border-left: 3px solid var(--accent)
+        border-radius: 0 6px 6px 0
+
+        > figure
+            margin: 0
+
+            img
+                display: block
+                width: 100%
+                max-width: 680px
+                margin: 0 auto
+                height: auto
+                border-radius: 4px
+                background: #fff
+                padding: .6rem
+                box-sizing: border-box
+                cursor: zoom-in
+
+            figcaption
+                position: static
+                text-align: left
+                font-weight: 400
+                margin-top: .8rem
+                font-size: 1.25rem
+                line-height: 1.5
+                color: var(--text-muted)
+
+        > .abstract
+            margin: 0
+            padding: 0
+            background: none
+            border: 0
+            font-size: 1.45rem
+            line-height: 1.7
+            color: var(--text)
+
+            p
+                margin: 0 0 1rem
+
+                &:last-child
+                    margin-bottom: 0
+
+// inline MathML in abstracts and captions
+.highlight-panel math
+    font-size: 1.1em
