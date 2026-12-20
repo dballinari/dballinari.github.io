@@ -43,4 +43,14 @@ layout: page
 			<a href="https://doi.org/10.1016/j.econlet.2024.111838">Paper</a>
 		</span>
 	</li>
+	<li>
+		<span class="entry-title">ps-calibrated-dml</span>
+		<span class="entry-meta">Double/debiased machine learning for the average treatment effect with calibrated propensity scores. Within each cross-fitting fold, the out-of-fold propensity scores are calibrated before they enter the inverse probability weights, using Platt scaling, beta calibration, isotonic regression, temperature scaling, Venn-ABERS or a custom method. Works with any scikit-learn regressor and classifier.</span>
+		<span class="entry-install"><code>pip install ps-calibrated-dml</code></span>
+		<span class="entry-links">
+			<a href="https://pypi.org/project/ps-calibrated-dml/">PyPI</a>
+			<a href="https://github.com/dballinari/Improving-the-Finite-Sample-Performance-of-DML-with-Propensity-Score-Calibration">GitHub</a>
+			<a href="https://doi.org/10.1002/jae.70057">Paper</a>
+		</span>
+	</li>
 </ul>
